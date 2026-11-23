@@ -96,6 +96,15 @@
 			debounce-interval = <15>;
 			gpio-key,wakeup;
 		};
+
+		hall_key {
+			label = "hall_key";
+			gpios = <&tlmm 66 GPIO_ACTIVE_LOW>;
+			linux,input-type = <5>;
+			linux,code = <0>;
+			gpio-key,wakeup;
+			debounce-interval = <15>;
+		};
 	};
 
 	vdda_usb_ss_dp_core: vdda_usb_ss_dp_core {
